@@ -1,0 +1,535 @@
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:39:18.077001] (0x0000000e) [trace] Inside handler for Component State Change ACA_2 Old State: STANDBY New State:INITIALIZED_OPERABLE
+[10:41:57.205001] (0x0000001b) [trace] Activation Button Pressed 
+[10:41:59.129001] (0x0000001b) [trace] Activation Button Pressed 
+[10:42:10.679001] (0x0000001b) [trace] Activation Button Pressed 
+[10:46:13.317001] (0x0000001b) [trace] Activation Button Pressed 
+[10:46:17.879001] (0x0000001b) [trace] Activation Button Pressed 
+[10:46:43.501001] (0x0000000e) [trace] Shutdown command received 
+[10:46:43.501001] (0x0000000e) [info] Exiting Activated
+[10:46:43.501001] (0x0000000e) [trace] Entering PrepareForShutdown 
+[10:46:43.501001] (0x0000000e) [trace] Writing Process Manager Command PREPARE_FOR_SHUTDOWN to ALL ALL
+[10:46:43.503001] (0x00000019) [trace] UPSDEBUG: Message received from subsystem regarding Preparation for Shutdown
+[10:46:43.503001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.503001] (0x0000000e) [trace] Updating Component Name TOWER Component State: INITIALIZED_OPERABLE
+[10:46:43.504001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:OPERABLE
+	SubsystemName:ORTIProcessManagerState:OPERABLE
+	SubsystemName:CPSCProcessManagerState:OPERABLE
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:OPERABLE
+===================================================================
+Component Name SC Component State: INITIALIZED_OPERABLE
+	SubsystemName:SMCProcessManagerState:OPERABLE
+	SubsystemName:SCDCProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.504001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.505001] (0x0000000e) [trace] Updating Component Name SC Component State: INITIALIZED_OPERABLE
+[10:46:43.505001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:OPERABLE
+	SubsystemName:ORTIProcessManagerState:OPERABLE
+	SubsystemName:CPSCProcessManagerState:OPERABLE
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:OPERABLE
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.505001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.505001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:OPERABLE
+	SubsystemName:ORTIProcessManagerState:OPERABLE
+	SubsystemName:CPSCProcessManagerState:OPERABLE
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:OPERABLE
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.505001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.505001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:OPERABLE
+	SubsystemName:CPSCProcessManagerState:OPERABLE
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:OPERABLE
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.506001] (0x0000000e) [trace] Inside handler for Component State Change TOWER Old State: INITIALIZED_OPERABLE New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.506001] (0x0000000e) [trace] Inside handler for Component State Change SC Old State: INITIALIZED_OPERABLE New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.506001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.506001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:OPERABLE
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:OPERABLE
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.507001] (0x0000000e) [trace] Inside handler for Component State Change SC Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.507001] (0x0000000e) [trace] Inside handler for Component State Change TOWER Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.507001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.507001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:OPERABLE
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.508001] (0x0000000e) [trace] Inside handler for Component State Change TOWER Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.508001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.508001] (0x0000000e) [trace] Updating Component Name ACA_4 Component State: INITIALIZED_OPERABLE
+[10:46:43.508001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:OPERABLE
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.508001] (0x0000000e) [trace] Inside handler for Component State Change TOWER Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.508001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.508001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.510001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.510001] (0x0000000e) [trace] Updating Component Name ACA_2 Component State: INITIALIZED_OPERABLE
+[10:46:43.510001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.511001] (0x0000000e) [trace] Inside handler for Component State Change ACA_4 Old State: INITIALIZED_OPERABLE New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.511001] (0x0000000e) [trace] Inside handler for Component State Change TOWER Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.511001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.511001] (0x0000000e) [trace] Updating Component Name ACA_1 Component State: INITIALIZED_OPERABLE
+[10:46:43.512001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+	SubsystemName:ACSProcessManagerState:OPERABLE
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.513001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:43.513001] (0x0000000e) [trace] Updating Component Name ACA_3 Component State: INITIALIZED_OPERABLE
+[10:46:43.513001] (0x0000000e) [trace] 2025-Mar-18 10:46:43
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+[10:46:43.514001] (0x0000000e) [trace] Inside handler for Component State Change ACA_2 Old State: INITIALIZED_OPERABLE New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.514001] (0x0000000e) [trace] Inside handler for Component State Change ACA_1 Old State: INITIALIZED_OPERABLE New State:PREPARE_FOR_SHUTDOWN
+[10:46:43.515001] (0x0000000e) [trace] Inside handler for Component State Change ACA_3 Old State: INITIALIZED_OPERABLE New State:PREPARE_FOR_SHUTDOWN
+[10:46:59.055001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:59.055001] (0x0000000e) [trace] 2025-Mar-18 10:46:59
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_2 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+[10:46:59.055001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:59.055001] (0x0000000e) [trace] 2025-Mar-18 10:46:59
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_2 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_3 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+[10:46:59.055001] (0x0000000e) [trace] Inside handler for Component State Change ACA_4 Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:46:59.055001] (0x0000000e) [trace] Inside handler for Component State Change ACA_1 Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:46:59.068001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:59.069001] (0x0000000e) [trace] 2025-Mar-18 10:46:59
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_2 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_3 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:OPERABLE
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+[10:46:59.069001] (0x0000000e) [trace] Inside handler for Component State Change ACA_2 Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:46:59.089001] (0x0000000e) [trace] Matched Rule Any PREPARE_FOR_SHUTDOWN 
+[10:46:59.089001] (0x0000000e) [trace] 2025-Mar-18 10:46:59
+===================================================================
+Component Name TOWER Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:MSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:ORTIProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:CPSCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SAFETYProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:FSEProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name SC Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:SMCProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SCDCProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_1 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_2 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_3 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+===================================================================
+Component Name ACA_4 Component State: PREPARE_FOR_SHUTDOWN
+	SubsystemName:ACSProcessManagerState:PREPARE_FOR_SHUTDOWN
+	SubsystemName:SRAProcessManagerState:PREPARE_FOR_SHUTDOWN
+[10:46:59.089001] (0x0000000e) [trace] Inside handler for Component State Change ACA_3 Old State: PREPARE_FOR_SHUTDOWN New State:PREPARE_FOR_SHUTDOWN
+[10:50:34.781001] (0x00000019) [trace] UPSDEBUG: Message received from subsystem regarding Preparation for Shutdown
+[10:50:34.781001] (0x0000000e) [info] Exiting PrepareForShutdown 
+[10:50:35.735001] (0x0000000e) [trace] UPSDEBUG: Entering Shutdown 
+[10:50:35.735001] (0x0000000e) [info] UPSDEBUG: initiateRequestedShutdownType ACTIVATED_SHUTDOWN  
+[10:50:35.735001] (0x0000000e) [trace] UPSDEBUG: CommunicationInterface::postEndSurgeryToConfigurationSubsystem
+[10:50:35.735001] (0x0000000e) [trace] UPSDEBUG: Shutdown::commandSystemShutdown SystemDeactivateEvent ACTIVATED_SHUTDOWN | ACTIVATED_RESTART 
+[10:50:35.736001] (0x0000000e) [info] [
+	{
+		"nodes" : 
+		[
+			"sra",
+			"msc",
+			"smc",
+			"scdc",
+			"safety"
+		],
+		"seconds_delay_after_command" : 50,
+		"shutdown_sequence" : 1
+	},
+	{
+		"nodes" : 
+		[
+			"acs"
+		],
+		"seconds_delay_after_command" : 30,
+		"shutdown_sequence" : 2
+	},
+	{
+		"nodes" : 
+		[
+			"cpsc",
+			"fse"
+		],
+		"seconds_delay_after_command" : 30,
+		"shutdown_sequence" : 3
+	}
+]
+[10:50:35.736001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to SRA ALL
+[10:50:35.737001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to MSC ALL
+[10:50:35.737001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to SMC ALL
+[10:50:35.737001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to SCDC ALL
+[10:50:35.737001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to SAFETY ALL
+[10:51:25.738001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to ACS ALL
+[10:51:55.739001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to CPSC ALL
+[10:51:55.739001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to FSE ALL
+[10:52:25.740001] (0x0000000e) [info] UPSDEBUG: Shutdown::react initiateUpsShutdown
+[10:52:25.740001] (0x0000000e) [info] UPSDEBUG: Shutdown::react TriggerUpsDeativationCommand starting
+[10:52:25.740001] (0x0000000e) [info] UPSDEBUG: Shutdown::react before initiateUpsDeactivation  
+[10:52:25.740001] (0x0000000e) [trace] UPSDEBUG: CommunicationInterface::initiateUpsDeactivation UPS_COMMAND_RESTART delay:60sec 
+[10:52:25.740001] (0x0000000e) [trace] UPSDEBUG: CommunicationInterface::initiateUpsDeactivation tpsc delay:5sec 
+[10:52:25.740001] (0x0000000e) [trace] UPSDEBUG: CommunicationInterface::initiateUpsDeactivation 2 
+[10:52:55.741001] (0x0000000e) [info] UPSDEBUG: Shutdown::react TriggerUpsDeativationCommand after delay: 30sec 
+[10:52:55.741001] (0x0000000e) [trace] Writing Process Manager Command SHUTDOWN to ORTI ALL
+[10:53:00.879001] (0x0000000e) [info] Exiting Shutdown 
+[10:53:00.879001] (0x0000000e) [info] Exiting Operational 
+[10:53:00.880001] (0x00000001) [trace] Exiting application 
+[10:53:00.899001] (0x0000001d) [warning] State Machine Event Poster is nullptr 
+[10:53:00.904001] (0x00000001) [info] Service is shutting down ...
+[10:53:00.905001] (0x00000001) [info] Service is destroyed
+[10:53:00.908001] (0x00000001) [info] Service is shutting down ...
+[10:53:00.909001] (0x00000001) [info] Service is destroyed
+[10:53:00.917001] (0x0000001d) [warning] State Machine Event Poster is nullptr 
